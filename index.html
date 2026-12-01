@@ -5,7 +5,7 @@
 h1{font-size:28px;color:#12405a}h2{font-size:20px;margin-top:28px;color:#12405a}ul{padding-left:22px}li{margin:6px 0}</style></head>
 <body>
 <h1>Personvern i Koranskole</h1>
-<p>Sist oppdatert: 10. november 2026</p>
+<p>Sist oppdatert: 1. desember 2026</p>
 <p>Koranskole er en gratis app for å lese, lytte til og lære Koranen. Vi samler bare inn det som trengs for at appen skal virke. Appen har ingen reklame, selger ikke data og sporer ikke brukerne for markedsføring. Kunstig intelligens brukes bare der det står under (sminkefiltre i Fellesskapet), og da bare på din egen telefon.</p>
 <h2>Hvem er ansvarlig</h2>
 <p>Behandlingsansvarlig: Abdikarim Mohamud. Kontakt: zeku12@hotmail.com.</p>
@@ -30,8 +30,16 @@ h1{font-size:28px;color:#12405a}h2{font-size:20px;margin-top:28px;color:#12405a}
 <li><strong>Hvem ser hva:</strong> bare de som er med i samtalen. Administrator leser ikke samtaler, bare det som er rapportert.</li>
 <li><strong>Telefonnummer</strong> vises aldri for andre. Vi lagrer ikke kjønn.</li>
 <li><strong>Lagre på telefonen:</strong> mottakere kan lagre bilder og snaps på sin egen telefon (snaps bare hvis avsenderen tillater det). Det kan vi ikke slette. Ingen app kan hindre skjermbilder helt.</li>
-<li><strong>Kamera, sminke og filtre:</strong> når du bruker sminke eller filtre i kameraet, finner telefonen ansiktet ditt med ansiktsgjenkjenningen som er innebygd i iPhone (Apple Vision). Dette skjer <strong>bare på telefonen din</strong>. Ansiktet, bildet og videoen sendes ikke til oss eller til andre for dette, og ansiktsdata lagres ikke. Det du tar opp, lagres bare midlertidig på telefonen til du selv sender det.</li>
+<li><strong>Kamera, sminke og filtre:</strong> når du bruker sminke eller filtre i kameraet, finner telefonen ansiktet ditt med ansiktsgjenkjenningen som er innebygd i iPhone (Apple Vision og TrueDepth-kameraet, se «Ansiktsdata» under). Dette skjer <strong>bare på telefonen din</strong>. Ansiktet, bildet og videoen sendes ikke til oss eller til andre for dette, og ansiktsdata lagres ikke. Det du tar opp, lagres bare midlertidig på telefonen til du selv sender det.</li>
 <li><strong>Sminke på et bilde du allerede har:</strong> da finner telefonen ansiktet med Google MediaPipe, også bare på telefonen din. Selve verktøyet (ca. 4 MB) lastes ned fra jsdelivr.net og Googles servere første gang; da ser de enhetens IP-adresse. «Mine looks» (sminkevalgene dine) lagres bare på din telefon.</li>
+</ul>
+<h2 id="ansiktsdata">Ansiktsdata (TrueDepth-kameraet) / Face data (TrueDepth camera)</h2>
+<ul>
+<li><strong>Hva som brukes:</strong> bare i kameraet i Fellesskapet (for godkjente voksne, aldri elever), og bare når du selv åpner kameraet og velger sminke eller et filter. På iPhone med TrueDepth-kamera bruker appen Apples ARKit til å finne ansiktets form, posisjon og bevegelse (ansiktsgeometri) i sanntid.</li>
+<li><strong>Hvorfor:</strong> bare for å legge sminken eller filteret riktig på ansiktet ditt i kamerabildet mens du ser på det. Ingenting annet. Ansiktsdata brukes ikke til å kjenne igjen hvem du er, ikke til innlogging, ikke til reklame, analyse eller sporing.</li>
+<li><strong>Lagring og sletting:</strong> ansiktsdataene behandles <strong>bare i telefonens minne, bilde for bilde</strong>, og forsvinner med en gang. De lagres aldri – verken på telefonen, hos oss eller hos andre. Det finnes derfor ingen ansiktsdata å slette.</li>
+<li><strong>Deling:</strong> ansiktsdata sendes aldri ut av telefonen og deles ikke med noen tredjepart. Bare det ferdige bildet eller videoen du selv velger å sende, deles med mottakerne i Fellesskapet (se over).</li>
+<li><em>English:</em> The app uses the TrueDepth camera (Apple ARKit face tracking) only in the adults-only Community camera, only when the user opens the camera and chooses makeup or a filter. Face geometry is used only on the device, in real time, to place the makeup or filter on the face in the live camera preview. Face data is processed in memory frame by frame and discarded immediately; it is never stored, never sent off the device, never shared with us or any third party, and never used for identification, authentication, advertising, analytics or tracking. Because it is never stored, there is no face data to retain or delete.</li>
 </ul>
 <h2>Hva vi ikke lagrer</h2>
 <ul>
@@ -57,7 +65,7 @@ h1{font-size:28px;color:#12405a}h2{font-size:20px;margin-top:28px;color:#12405a}
 <h2>Hvor lenge</h2>
 <ul>
 <li>Konto og fremgang lagres så lenge brukeren er aktiv.</li>
-<li><strong>Slette konto:</strong> en lærer eller foresatt kan trykke «Slett kontoen min» under Mer. Kontoen stenges med en gang og slettes for godt (innlogging, opptak og fremgang) etter 30 dager. En administrator kan slette en elevs konto på samme måte. En administrator kan også slette en konto for godt med en gang.</li>
+<li><strong>Slette konto:</strong> alle (elev, foresatt, lærer og administrator) kan trykke «Slett kontoen min» i appen (under Mer, Profil eller Admin). Kontoen stenges med en gang og slettes for godt (innlogging, opptak og fremgang) etter 30 dager. En administrator kan også slette en konto, og kan slette den for godt med en gang.</li>
 <li>Lydopptak av lekser og lærerens lydsvar slettes automatisk etter 90 dager. Teksten og vurderingen beholdes.</li>
 <li>Sikkerhetskopier slettes etter 30 dager.</li>
 </ul>
